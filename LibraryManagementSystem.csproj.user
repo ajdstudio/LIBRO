@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Admin\AdminDashboardPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Admin\AdminMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Admin\AdminViewAllAccPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Login\LogIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\BorrowingReqPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\ChangePassPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\OverduePage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\RegAdminPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\RegUserPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\ReturnsPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\ViewAllAccPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SuperAdmin\SuperAdminMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\DashboardPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SharedPages\UserControls\ManageBooksPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\BorrowedBookCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\BrowseBooksPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\MyAccountPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\MyBorrowedBooksPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\RequestReturnPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\UserMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

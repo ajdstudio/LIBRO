@@ -1,0 +1,774 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\changepasspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\changepasspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\database\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:database\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\security\\passwordsecurityhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:security\\passwordsecurityhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\session\\accountsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:session\\accountsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\user\\usermain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\usermain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\viewallaccpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\viewallaccpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\returnspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\returnspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\regadminpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\regadminpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\reguserpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\reguserpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\overduepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\overduepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\managebookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\managebookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\dashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\dashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\changepasspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\changepasspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\borrowingreqpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\borrowingreqpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\admin\\adminviewallaccpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:admin\\adminviewallaccpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\admin\\admindashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:admin\\admindashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\admin\\adminmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:admin\\adminmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\superadmin\\superadminmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:superadmin\\superadminmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\user\\requestreturnpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\requestreturnpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\user\\myborrowedbookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\myborrowedbookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\user\\myaccountpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\myaccountpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\user\\borrowedbookcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\borrowedbookcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\user\\borrowedbookcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\borrowedbookcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\user\\browsebookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\browsebookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\sharedpages\\usercontrols\\changepasspage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\changepasspage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\reguserpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\reguserpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\library_book_borrowing_system\\librarymanagementsystem\\login\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:login\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\admin\\adminmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:admin\\adminmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\superadmin\\superadminmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:superadmin\\superadminmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\user\\requestreturnpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\requestreturnpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\user\\myborrowedbookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\myborrowedbookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\user\\myaccountpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\myaccountpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\user\\browsebookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:user\\browsebookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\viewallaccpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\viewallaccpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\returnspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\returnspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\regadminpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\regadminpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\overduepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\overduepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\managebookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\managebookspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\dashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\dashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\sharedpages\\usercontrols\\borrowingreqpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:sharedpages\\usercontrols\\borrowingreqpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\admin\\adminviewallaccpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:admin\\adminviewallaccpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\admin\\admindashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:admin\\admindashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 81,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LogIn.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Login\\LogIn.cs",
+              "RelativeDocumentMoniker": "Login\\LogIn.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Login\\LogIn.cs",
+              "RelativeToolTip": "Login\\LogIn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:56:27.513Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PasswordSecurityHash.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Security\\PasswordSecurityHash.cs",
+              "RelativeDocumentMoniker": "Security\\PasswordSecurityHash.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Security\\PasswordSecurityHash.cs",
+              "RelativeToolTip": "Security\\PasswordSecurityHash.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:33:15.792Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Database\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "Database\\DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Database\\DatabaseConnection.cs",
+              "RelativeToolTip": "Database\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:26:26.423Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChangePassPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ChangePassPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ChangePassPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ChangePassPage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\ChangePassPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:19.496Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountSession.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Session\\AccountSession.cs",
+              "RelativeDocumentMoniker": "Session\\AccountSession.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Session\\AccountSession.cs",
+              "RelativeToolTip": "Session\\AccountSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:28:13.366Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserMain.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\UserMain.cs",
+              "RelativeDocumentMoniker": "User\\UserMain.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\UserMain.cs",
+              "RelativeToolTip": "User\\UserMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:56:07.72Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ViewAllAccPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ViewAllAccPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ViewAllAccPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ViewAllAccPage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\ViewAllAccPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:15:59.004Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegAdminPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\RegAdminPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\RegAdminPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\RegAdminPage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\RegAdminPage.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAUwFcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:11:50.1Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegUserPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\RegUserPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\RegUserPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\RegUserPage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\RegUserPage.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:14:16.516Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReturnsPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ReturnsPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ReturnsPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ReturnsPage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\ReturnsPage.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:15:31.147Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OverduePage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\OverduePage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\OverduePage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\OverduePage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\OverduePage.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:11:26.195Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManageBooksPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ManageBooksPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ManageBooksPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ManageBooksPage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\ManageBooksPage.cs",
+              "ViewState": "AgIAAOgBAAAAAAAAAADwvwECAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:08:43.569Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\DashboardPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\DashboardPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\DashboardPage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\DashboardPage.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAIwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:02:22.74Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminViewAllAccPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminViewAllAccPage.cs",
+              "RelativeDocumentMoniker": "Admin\\AdminViewAllAccPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminViewAllAccPage.cs",
+              "RelativeToolTip": "Admin\\AdminViewAllAccPage.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:53:00.271Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BorrowingReqPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\BorrowingReqPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\BorrowingReqPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\BorrowingReqPage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\BorrowingReqPage.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAcwCMBAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T23:37:53.486Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ChangePassPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ChangePassPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ChangePassPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ChangePassPage.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\ChangePassPage.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowIkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T23:33:38.705Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminDashboardPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminDashboardPage.cs",
+              "RelativeDocumentMoniker": "Admin\\AdminDashboardPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminDashboardPage.cs",
+              "RelativeToolTip": "Admin\\AdminDashboardPage.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAwwNwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:52:26.429Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminMain.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminMain.cs",
+              "RelativeDocumentMoniker": "Admin\\AdminMain.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminMain.cs",
+              "RelativeToolTip": "Admin\\AdminMain.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAA7wM0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:52:06.457Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SuperAdminMain.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SuperAdmin\\SuperAdminMain.cs",
+              "RelativeDocumentMoniker": "SuperAdmin\\SuperAdminMain.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SuperAdmin\\SuperAdminMain.cs",
+              "RelativeToolTip": "SuperAdmin\\SuperAdminMain.cs",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAqwA4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:44:06.121Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RequestReturnPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\RequestReturnPage.cs",
+              "RelativeDocumentMoniker": "User\\RequestReturnPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\RequestReturnPage.cs",
+              "RelativeToolTip": "User\\RequestReturnPage.cs",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAcwAcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:28:19.89Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MyBorrowedBooksPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\MyBorrowedBooksPage.cs",
+              "RelativeDocumentMoniker": "User\\MyBorrowedBooksPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\MyBorrowedBooksPage.cs",
+              "RelativeToolTip": "User\\MyBorrowedBooksPage.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T11:04:07.307Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BorrowedBookCard.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\BorrowedBookCard.cs",
+              "RelativeDocumentMoniker": "User\\BorrowedBookCard.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\BorrowedBookCard.cs",
+              "RelativeToolTip": "User\\BorrowedBookCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:04:25.646Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MyAccountPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\MyAccountPage.cs",
+              "RelativeDocumentMoniker": "User\\MyAccountPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\MyAccountPage.cs",
+              "RelativeToolTip": "User\\MyAccountPage.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowDYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T23:23:22.999Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BrowseBooksPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\BrowseBooksPage.cs",
+              "RelativeDocumentMoniker": "User\\BrowseBooksPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\BrowseBooksPage.cs",
+              "RelativeToolTip": "User\\BrowseBooksPage.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAwwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T23:26:39.116Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BorrowedBookCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\BorrowedBookCard.cs",
+              "RelativeDocumentMoniker": "User\\BorrowedBookCard.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\BorrowedBookCard.cs [Design]",
+              "RelativeToolTip": "User\\BorrowedBookCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:32.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ChangePassPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ChangePassPage.Designer.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ChangePassPage.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ChangePassPage.Designer.cs",
+              "RelativeToolTip": "SharedPages\\UserControls\\ChangePassPage.Designer.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAA3wOcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T23:34:26.226Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegUserPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\RegUserPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\RegUserPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\RegUserPage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\RegUserPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:27.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:34:23.296Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LogIn.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Login\\LogIn.Designer.cs",
+              "RelativeDocumentMoniker": "Login\\LogIn.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Login\\LogIn.Designer.cs",
+              "RelativeToolTip": "Login\\LogIn.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:33:45.568Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LogIn.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Login\\LogIn.cs",
+              "RelativeDocumentMoniker": "Login\\LogIn.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Login\\LogIn.cs [Design]",
+              "RelativeToolTip": "Login\\LogIn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:56:25.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdminMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminMain.cs",
+              "RelativeDocumentMoniker": "Admin\\AdminMain.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminMain.cs [Design]",
+              "RelativeToolTip": "Admin\\AdminMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:53:55.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SuperAdminMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SuperAdmin\\SuperAdminMain.cs",
+              "RelativeDocumentMoniker": "SuperAdmin\\SuperAdminMain.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SuperAdmin\\SuperAdminMain.cs [Design]",
+              "RelativeToolTip": "SuperAdmin\\SuperAdminMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:53:06.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RequestReturnPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\RequestReturnPage.cs",
+              "RelativeDocumentMoniker": "User\\RequestReturnPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\RequestReturnPage.cs [Design]",
+              "RelativeToolTip": "User\\RequestReturnPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:37.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MyAccountPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\MyAccountPage.cs",
+              "RelativeDocumentMoniker": "User\\MyAccountPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\MyAccountPage.cs [Design]",
+              "RelativeToolTip": "User\\MyAccountPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:20:16.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MyBorrowedBooksPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\MyBorrowedBooksPage.cs",
+              "RelativeDocumentMoniker": "User\\MyBorrowedBooksPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\MyBorrowedBooksPage.cs [Design]",
+              "RelativeToolTip": "User\\MyBorrowedBooksPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:23:22.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BrowseBooksPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\BrowseBooksPage.cs",
+              "RelativeDocumentMoniker": "User\\BrowseBooksPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\User\\BrowseBooksPage.cs [Design]",
+              "RelativeToolTip": "User\\BrowseBooksPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:33.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ViewAllAccPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ViewAllAccPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ViewAllAccPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ViewAllAccPage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\ViewAllAccPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:29.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ReturnsPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ReturnsPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ReturnsPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ReturnsPage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\ReturnsPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:28.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RegAdminPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\RegAdminPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\RegAdminPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\RegAdminPage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\RegAdminPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:26.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OverduePage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\OverduePage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\OverduePage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\OverduePage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\OverduePage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:25.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ManageBooksPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ManageBooksPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\ManageBooksPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\ManageBooksPage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\ManageBooksPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:22.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DashboardPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\DashboardPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\DashboardPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\DashboardPage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\DashboardPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:43:36.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "BorrowingReqPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\BorrowingReqPage.cs",
+              "RelativeDocumentMoniker": "SharedPages\\UserControls\\BorrowingReqPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\SharedPages\\UserControls\\BorrowingReqPage.cs [Design]",
+              "RelativeToolTip": "SharedPages\\UserControls\\BorrowingReqPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:17.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AdminViewAllAccPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminViewAllAccPage.cs",
+              "RelativeDocumentMoniker": "Admin\\AdminViewAllAccPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminViewAllAccPage.cs [Design]",
+              "RelativeToolTip": "Admin\\AdminViewAllAccPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:45:14.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AdminDashboardPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminDashboardPage.cs",
+              "RelativeDocumentMoniker": "Admin\\AdminDashboardPage.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Library_Book_Borrowing_System\\LibraryManagementSystem\\Admin\\AdminDashboardPage.cs [Design]",
+              "RelativeToolTip": "Admin\\AdminDashboardPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:36:40.743Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
